@@ -1,5 +1,7 @@
 # RSS to Discord Auto Poster
 
+![RSS to Discord Auto Poster demo](assets/demo.png)
+
 This project automatically fetches news from multiple RSS feeds and posts them to a Discord channel using a webhook. It features intelligent scheduling with random posting patterns via GitHub Actions.
 
 ## Features
